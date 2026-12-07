@@ -177,6 +177,12 @@ Best ROS 2 practices on architecture and clean code from Henki Robotics
 
 [website](https://ajime.io)
 
+**unitree-quadruped-inspection-mission**
+
+Zero-dependency industrial quadruped mission planner, 2D/3D hazardous-zone geofence guard, thermal/gauge/gas schema validator, and offline fail-closed replay CLI (Unitree B2/B2-Ex/As2-W/Go2-W).
+
+[github](https://github.com/guma-robots/unitree-quadruped-inspection-mission)
+
 ## Awesome ROS2 lists
 
 **Awesome ROS packages**
