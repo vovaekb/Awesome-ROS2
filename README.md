@@ -137,6 +137,12 @@ Space ROS Community Meeting June 16th, 2023.
 
 ### Simulation
 
+**gz_rfid_system**
+
+Lightweight Gazebo Sim (`gz-sim`) system plugin and ROS 2 Jazzy bridge for RFID proximity tag simulation with dynamic runtime range control.
+
+[github](https://github.com/levi-dev8/gz_rfid_system)
+
 ## 👨🏻‍💻 Development tools
 
 ### IDEs
