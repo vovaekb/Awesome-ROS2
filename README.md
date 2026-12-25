@@ -177,6 +177,12 @@ Best ROS 2 practices on architecture and clean code from Henki Robotics
 
 [website](https://ajime.io)
 
+**Q-NSAI Constraint Bench (Rust C-ABI & ROS 2 Safety Verifier)**
+
+Zero-dependency Rust neuro-symbolic safety-envelope verifier (288.9 ns/op, 3.46M ops/s) and QUBO optimizer with a C-ABI shared library (`cdylib`) and ROS 2 control-loop wrapper.
+
+[github](https://github.com/ofraMesseJ/qnsai-constraint-bench)
+
 ## Awesome ROS2 lists
 
 **Awesome ROS packages**
