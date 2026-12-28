@@ -137,6 +137,13 @@ Space ROS Community Meeting June 16th, 2023.
 
 ### Simulation
 
+**Kestrel Autonomy**
+
+Open-source simulator for GPS-denied UAV navigation and mission autonomy with ROS 2 Jazzy nodes, GNSS jamming and sensor-fault scenarios.
+
+[github](https://github.com/Darthh/kestrel-autonomy)
+[website](https://kestrel-autonomy.com/)
+
 ## 👨🏻‍💻 Development tools
 
 ### IDEs
